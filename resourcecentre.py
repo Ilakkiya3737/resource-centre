@@ -139,7 +139,8 @@ def go():
                 print("Invalid item type.")
 
 
-        elif x == 5:
+        
+        elif x == 5:  
             print("")
             print("==============================================")
             print("Show how many items are available")
